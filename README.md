@@ -9,7 +9,7 @@ Many sign-up forms enforce composition rules and short maximum lengths that NIST
 ## Installation
 
 ```bash
-pip install trysac-password-policy-nist
+pip install "git+https://github.com/Trysac/u159-password-policy-nist"
 ```
 
 ## Usage
